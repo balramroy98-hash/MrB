@@ -1,0 +1,11 @@
+{
+  "name": "MrB — Play & Learn World",
+  "short_name": "MrB",
+  "description": "Voice-first Montessori play & early learning universe for 3-year-olds",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFF9EE",
+  "theme_color": "#FF9F1C",
+  "orientation": "any",
+  "icons": []
+}
