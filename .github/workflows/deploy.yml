@@ -29,6 +29,13 @@ jobs:
         run: npm ci
       - name: Build
         run: npm run build
+      - name: Ensure GitHub Actions Pages source
+        run: |
+          curl -sS -X PUT \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
+            "https://api.github.com/repos/${{ github.repository }}/pages" \
+            -d '{"build_type":"workflow"}' || true
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
